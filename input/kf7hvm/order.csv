@@ -1,22 +1,20 @@
-zones,contacts,channels
-PNWDigital,Oregon 1,Rainier Hill
-Hotspot,Washington 2,DPHS Static
-Local,Washington 1,DPHS Wide
-SeattleDMR,Cascades 1,
-Rainier Hill,Local 1,
-Longview,Local 2,
-DPHS Static,Parrot 1,
-DPHS Wide,,
-UL Tone,,
-Simplex D UHF,,
-Simplex A VHF,,
-Simplex A UHF,,
-Simplex D VHF,,
-Kelso/Columbia,,
-Ariel/Ariel VHF,,
-Boistfort/BawFaw,,
-Corbett/Lookout,,
-HoodRiver/Burd,,
-Olympia/Cap Pk,,
-Portland,,
-Salem,,
+zones,contacts,channels,scanlists
+PNWDigital,Oregon 1,Rainier Hill,Poplar Scan
+Hotspot,Washington 2,DPHS Static,Simplex Scan
+Local,Washington 1,DPHS Wide,
+Rainier Hill,Cascades 1,,
+Longview,Local 1,,
+DPHS Static,Local 2,,
+DPHS Wide,Parrot 1,,
+UL Tone,,,
+Simplex D UHF,,,
+Simplex A VHF,,,
+Simplex A UHF,,,
+Simplex D VHF,,,
+Kelso/Columbia,,,
+Boistfort/BawFaw,,,
+Corbett/Lookout,,,
+HoodRiver/Burd,,,
+Olympia/Cap Pk,,,
+Portland,,,
+Salem,,,
