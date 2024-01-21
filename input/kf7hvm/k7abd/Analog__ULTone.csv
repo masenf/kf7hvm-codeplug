@@ -1,4 +1,5 @@
 Zone,Channel Name,Bandwidth,Power,RX Freq,TX Freq,CTCSS Decode,CTCSS Encode,TX Prohibit
+UL Tone,GM233 5R,20K,High,462.650,467.650,233.6,233.6,Off
 UL Tone,GM136 1,20K,High,462.55,462.55,136.5,136.5,Off
 UL Tone,GM136 2,20K,High,462.575,462.575,136.5,136.5,Off
 UL Tone,GM136 3,20K,High,462.6,462.6,136.5,136.5,Off
