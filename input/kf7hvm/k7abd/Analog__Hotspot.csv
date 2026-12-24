@@ -1,2 +1,2 @@
 Zone,Channel Name,Bandwidth,Power,RX Freq,TX Freq,CTCSS Decode,CTCSS Encode,TX Prohibit
-Hotspot,KF7HVM Rainier AllStar,25K,Low,144.960,144.960,114.8,114.8,Off
+Hotspot,KF7HVM Rainier AllStar,25K,High,144.960,144.960,114.8,114.8,Off
