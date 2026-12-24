@@ -30,5 +30,5 @@ CodeplugRecipe(
     ],
     output_farnsworth=[(cp_dir / "example-md-uv380.json")],
     output_gb3gf=True,
-    output_radiofoundry=True,
+    output_radiofoundry=[(cp_dir / "radiofoundry" / "codeplug.yaml")],
 ).generate(output / cp_dir.name)

@@ -1,0 +1,10 @@
+settings:
+  defaultID: id1
+  boot:
+    message1: "$DATE"
+    message2: PNWDigital
+radioIDs:
+  - dmr: {id: id1, name: KF7HVM, number: 3171501}
+radioFoundry:
+  modeSettings:
+    YSF: {callsign: KF7HVM}
