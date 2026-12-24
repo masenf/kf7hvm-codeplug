@@ -93,7 +93,7 @@ for step-by-step instructions.
 #### Requirements
 
 * linux, macOS, windows
-* python 3.6+ (python 3.8 recommended)
+* python 3.11+
 * [tox](https://tox.readthedocs.io/en/latest/)
 
 #### Build
