@@ -12,13 +12,6 @@ if [ -f "$DIR/../.env" ]; then
     set +a
 fi
 
-if [ -n "$REPEATERBOOK" ]; then
-    DZCB_REPEATERBOOK_EXPORTS="$(python "$DIR/fetch_repeaterbook.py")" || exit 1
-    export DZCB_REPEATERBOOK_EXPORTS
-    # dzcb ignores exports when it has a token of its own
-    unset DZCB_REPEATERBOOK_TOKEN
-fi
-
 if find --version 2>/dev/null | grep "GNU findutils" > /dev/null; then
     FIND_OPTS="-executable"
 else
