@@ -28,5 +28,6 @@ CodeplugRecipe(
         (cp_dir / "gd77-kf7hvm.conf")
     ],
     output_farnsworth=[(cp_dir / "example-md-uv380.json")],
-    output_gb3gf=True
+    output_gb3gf=True,
+    output_radiofoundry=True,
 ).generate(output / cp_dir.name)

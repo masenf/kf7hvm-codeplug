@@ -5,6 +5,13 @@
 
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null 2>&1 && pwd )"
 
+# RepeaterBook API credentials for local builds (optional)
+if [ -f "$DIR/../.env" ]; then
+    set -a
+    . "$DIR/../.env"
+    set +a
+fi
+
 if find --version 2>/dev/null | grep "GNU findutils" > /dev/null; then
     FIND_OPTS="-executable"
 else
