@@ -18,6 +18,14 @@ Generated from a variety of online sources using
 
 ### Repeaterbook Proximity
 
+FM repeaters near the locations in each `prox.csv`.
+Data provided by [repeaterbook.com](https://www.repeaterbook.com/).
+
+Only local builds with RepeaterBook
+[website exports](https://github.com/mycodeplug/dzcb/blob/main/doc/REPEATERBOOK.md#website-exports)
+include these zones. Those codeplugs are for the operator's own use only and must not be
+published. GitHub builds leave the zones out.
+
 ### [Local](https://github.com/mycodeplug/dzcb/blob/main/src/dzcb/data/k7abd/Digital-Repeaters__Local.csv)
 
 Information on these Western Washington standalone DMR repeaters was
