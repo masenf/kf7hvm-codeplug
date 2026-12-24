@@ -1,13 +1,13 @@
 zones,contacts,channels,scanlists
 PNWDigital,Oregon 1,Rainier Hill,Poplar Scan
-Hotspot,Washington 2,DPHS Static,Simplex Scan
-Local,Washington 1,DPHS Wide,
-Rainier Hill,Cascades 1,,
-Longview,Local 1,,
-DPHS Static,Local 2,,
-DPHS Wide,Parrot 1,,
-UL Tone,,,
-Simplex D UHF,,,
+Hotspot,Washington 2,Kelso/Columbia,Simplex Scan
+Local,Washington 1,Corbett/Lookout,
+Rainier Hill,Cascades 1,HoodRiver/Burd,
+Longview,Local 1,Portland/,
+DPHS Static,Local 2,Salem/,
+DPHS Wide,Parrot 1,KF7HVM Rainier,
+UL Tone,,DPHS Static,
+Simplex D UHF,,DPHS Wide,
 Simplex A VHF,,,
 Simplex A UHF,,,
 Simplex D VHF,,,
