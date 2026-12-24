@@ -21,4 +21,5 @@ python -m dzcb \
                 "$DIR/gd77-kf7hvm.conf" \
     --farnsworth-template-json "$DIR/example-md-uv380.json" \
     --gb3gf \
+    --radiofoundry "$DIR/radiofoundry/codeplug.yaml" \
 -- $OUTPUT/$(basename "$DIR")
