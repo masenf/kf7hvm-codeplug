@@ -1,0 +1,10 @@
+settings:
+  defaultID: id1
+  boot:
+    message1: "$DATE"
+    message2: PNWDigital
+radioIDs:
+  - dmr: {id: id1, name: WA7RPM, number: 3141229}
+radioFoundry:
+  modeSettings:
+    YSF: {callsign: WA7RPM}

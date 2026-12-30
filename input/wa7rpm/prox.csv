@@ -1,0 +1,9 @@
+Zone Name,Lat,Long,Distance,Unit,Band(2m;1.25m;70cm),Use,Operational Status
+Longview WA UHF 35mi,46.13819885,-122.93800354,35,miles,70cm,OPEN,On-Air
+Astoria OR UHF 30mi,46.18790054,-123.83100128,30,miles,70cm,OPEN,On-Air
+Portland OR UHF 30mi,45.52310181,-122.67600250,30,miles,70cm,OPEN,On-Air
+Salem OR UHF 39mi,44.94290161,-123.03500366,39,miles,70cm,OPEN,On-Air
+TheDalles OR UHF 30mi,45.5946,-121.1787,30,miles,70cm,OPEN,On-Air
+Bend OR UHF 25mi,44.0582,-121.3153,25,miles,70cm,OPEN,On-Air
+Hermiston OR UHF 50mi,45.8404,-119.2895,50,miles,70cm,OPEN,On-Air
+Burns OR UHF 50mi,43.5863,-119.0541,50,miles,70cm,OPEN,On-Air

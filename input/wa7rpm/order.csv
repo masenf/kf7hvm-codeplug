@@ -1,0 +1,15 @@
+zones,contacts,channels,scanlists
+PNWDigital,Oregon 1,Rainier Hill,Poplar Scan
+Local,Washington 2,Kelso/Columbia,Simplex Scan
+Rainier Hill,Washington 1,Corbett/Lookout,
+Longview,Cascades 1,HoodRiver/Burd,
+UL Tone,Local 1,Portland/,
+GMRS Repeaters,Local 2,Salem/,
+Simplex D UHF,Parrot 1,,
+Simplex A UHF,,,
+Kelso/Columbia,,,
+Corbett/Lookout,,,
+HoodRiver/Burd,,,
+Olympia/Cap Pk,,,
+Portland,,,
+Salem,,,
