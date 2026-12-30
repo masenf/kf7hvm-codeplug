@@ -1,0 +1,6 @@
+Zone,Channel Name,Bandwidth,Power,RX Freq,TX Freq,CTCSS Decode,CTCSS Encode,TX Prohibit
+GMRS Repeaters,HREP Kelso,20K,High,462.600,467.600,136.5,136.5,Off
+GMRS Repeaters,Rainier GMRS,20K,High,462.650,467.650,114.8,114.8,Off
+GMRS Repeaters,Woodland 600,20K,High,462.600,467.600,156.7,156.7,Off
+GMRS Repeaters,M1A1 crewman,20K,High,462.675,467.675,123.0,123.0,Off
+GMRS Repeaters,WRKR649 Winlock,20K,High,462.700,467.700,Off,136.5,Off
