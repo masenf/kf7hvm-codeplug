@@ -2,5 +2,3 @@ Channels_pattern,Channels_repl,Zones_pattern,Zones_repl,Contacts_pattern,Contact
 Oregon,OR,Longview/Rainier,Rainier Hill,,,
 Washington,WA,,,,,
 Longview/Rainier,Rainier Hill,,,,,
-^N7DEM Longview.*,N7DEM Longview,,,,,
-^K7PG Chehalis.*,K7PG Chehalis,,,,,
