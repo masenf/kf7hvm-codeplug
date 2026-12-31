@@ -1,0 +1,4 @@
+Zone,Channel Name,Bandwidth,Power,RX Freq,TX Freq,CTCSS Decode,CTCSS Encode,TX Prohibit
+Neer City,KF7HVM Rainier AllStar,25K,High,144.960,144.960,114.8,114.8,Off
+Neer City,NW7RA Rainier Glen,25K,High,146.900,146.300,Off,82.5,Off
+Neer City,N7DEM Rainier,25K,High,145.130,144.530,114.8,114.8,Off
