@@ -18,7 +18,7 @@ Generated from a variety of online sources using
 
 ### Repeaterbook Proximity
 
-FM repeaters near the locations in each `prox.csv`.
+FM and digital repeaters near the locations in each `prox.csv`.
 Data provided by [repeaterbook.com](https://www.repeaterbook.com/).
 
 Only local builds with a
